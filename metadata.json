@@ -1,0 +1,5 @@
+{
+  "name": "FocusFlow Todo",
+  "description": "A minimalist, high-performance todo list with Google authentication and real-time sync.",
+  "requestFramePermissions": []
+}
